@@ -4,4 +4,4 @@
 
 A built copy of the new Padel Riot website, for feedback before launch. The players, scores and courts are made up. The demo stays in your browser.
 
-The source is in [itsmemeworks/padel-riot](https://github.com/itsmemeworks/padel-riot/pull/68), at commit `c5d6f42`. [AGPL-3.0-only](LICENSE) · [Third-party notices](notices.txt)
+The source is in [itsmemeworks/padel-riot](https://github.com/itsmemeworks/padel-riot/pull/68), at commit `1fba553`. [AGPL-3.0-only](LICENSE) · [Third-party notices](notices.txt)
